@@ -1,0 +1,184 @@
+ /* --------- RESET --------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url(./FB_IMG_17537918890221180.jpg) no-repeat center/cover;
+    min-height: 100vh;
+    color: #120a0a;
+}
+
+/* --------- HEADER --------- */
+header {
+    background: #000;
+    border-bottom: 2px solid #37add4;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #37add4;
+    letter-spacing: 2px;
+    
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 25px;
+}
+
+nav a {
+    color: #37add4;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+}
+
+nav a:hover {
+    border-color: #37add4;
+}
+
+/* --------- HERO --------- */
+.hero {
+    height: 80vh;
+    background: url('https://picsum.photos/1920/1080?blur=2') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: #020202;
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    color: #060606;
+}
+
+.hero button {
+    background: #070707;
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #000;
+    border-radius: 5px;
+}
+
+/* --------- ENCARTS --------- */
+.encart {
+    padding: 60px 40px;
+    width: 90%;
+    margin: 40px auto;
+    background: #111;
+    border: 1px solid #37add4;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.encart h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #37add4;
+}
+
+/* --------- DIAPORAMA --------- */
+.slider {
+    width: 100%;
+    max-width: 900px;
+    height: 450px;
+    margin: auto;
+    overflow: hidden;
+    border: 3px solid #d44437;
+    border-radius: 12px;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 400%;
+    animation: slide 12s infinite;
+}
+
+.slides img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Animation */
+@keyframes slide {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-150%); }
+    50% { transform: translateX(-200%); }
+    75% { transform: translateX(-300%); }
+    100% { transform: translateX(0); }
+}
+
+/* --------- CARDS SERVICES --------- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #1b1b1b;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 260px;
+    border: 1px solid #4232d4;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* --------- FORMULAIRE --------- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #d43737;
+    background: #0d0d0d;
+    color: white;
+    border-radius: 5px;
+}
+
+button[type=submit] {
+    padding: 12px;
+    background: #37add4;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --------- FOOTER --------- */
+footer {
+    background: #37add4;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #37add4;
+    margin-top: 40px;
+}
